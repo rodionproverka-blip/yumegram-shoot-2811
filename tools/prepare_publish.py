@@ -21,6 +21,6 @@ scripts=''.join(f'<article class="prop"><h3>{escape(v["title"])}</h3><a class="b
 vids=''.join(f'<article class="panel"><h2>{title}</h2><video controls playsinline preload="none" src="assets/video/{key}.mp4" style="width:100%;max-height:520px"></video></article>' for key,title in [('a','Sylus'),('b','Ranni')])
 (D/'sources.html').write_text(f'''<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Материалы смены · YumeGram</title><link rel="stylesheet" href="style.css?v=2811p1"><body><header class="masthead"><div class="mast-inner"><a class="brand" href="index.html">YUMEGRAM · 28.11</a><a class="btn" href="index.html">К съёмочной карте</a></div></header><main class="shell"><div class="page-head"><h1>Материалы смены</h1></div><section class="section"><h2>Видео фигурок</h2><div class="setup-grid">{vids}</div></section><section class="section"><h2>Документы сценариев</h2><div class="prop-list">{scripts}</div></section></main><footer class="footer shell">YUMEGRAM · 28.11</footer></body></html>''')
 (D/'.nojekyll').touch()
-p=D/'index.html';p.write_text(re.sub(r'\?v=2811(?!p1)', '?v=2811p1', p.read_text()))
+p=D/'index.html';p.write_text(re.sub(r'\?v=2811(?:p[0-9]+)?', '?v=2811p2', p.read_text()))
 p=R/'README.md';s=p.read_text().replace('Локальная карта: 8 готовых роликов, 2 ожидают сценариев. Ничего не публикуется.','Съёмочная карта 28.11: 8 роликов.\n\nСайт: https://rodionproverka-blip.github.io/yumegram-shoot-2811/');p.write_text(s)
 print('Removed placeholders and production notes')
