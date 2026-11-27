@@ -1,0 +1,18 @@
+{
+  "prompt": "Colored 2D cartoon filming storyboard for Yumegram. Exact grid 4 columns x 3 rows, twelve equal vertical panels. Pasha same adult man in provided photos, center parted black hair pointed goatee septum ring, light plain T shirt. Same black collectible shop shelves and dark table, no window. Bright soft cool-white artificial light, readable faces and natural skin, subtly cool shelves. No text, captions, stars, interface or numbers; these added in editing. Row major: 1 seated Pasha holds selfie camera out of frame, tired sideways glance, shelves behind. 2 same seated selfie framing gently pivots right to show shelves, Pasha smiles points thumb over shoulder. 3 standing selfie front of shelves, pleased playful face. 4 matching selfie Pasha holds a small stable clothed collectible on broad base near lens supported safely from underneath, same shelf. 5 close shelf with clothed fantasy statue with thin sword; guest hand enters frame reaching toward sword but STOPS before touching it, completely stationary statue. 6 close Pasha slowly turns with cold angry stare toward guest off camera. 7 medium Pasha frozen with hand hovering while blank space around upper body accommodates a circular interface graphic to be added, shelves behind. 8 matching medium Pasha takes one comic step toward camera, no contact. 9 seated at table Pasha holding gamepad in both hands smiling to offscreen TV left. 10 tight closeup smartphone with blank pale grey screen held vertically, gamepad rests on lap below. 11 matching medium Pasha holding phone looking stunned at wall, slowly lowering gamepad to lap. 12 matching medium Pasha smiling placing a plain closed shipping cardboard box on table and patting its lid, blank box face reserved for brand graphic. Distinct accurate actions and camera framing in every cell. No weapons in real hands, no damage to collectible. Preserve room geometry.",
+  "references": [
+    "sources/references/room-2.png",
+    "sources/references/room-4.png"
+  ],
+  "grid": [
+    4,
+    3
+  ],
+  "outputFile": "new-grid.png",
+  "outputSha256": "eebe851cf05561e250e7e94c9332af8ecf846b091a82dc21fa03e995607e2037",
+  "referenceHashes": {
+    "room-2.png": "ea19e700cda6c5a6473f67cf5ce8626e50d6d955f81258347541887844033f56",
+    "room-4.png": "3daf3dd5fc3fa91e23078728f97b2cd618eca4c59345294d2db4cd1efcb765a0"
+  },
+  "tool": "image_gen.imagegen"
+}

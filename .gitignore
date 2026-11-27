@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+data/
+sources/videos/
+sources/analysis/
+.sync-checkout/
+*.tar.gz

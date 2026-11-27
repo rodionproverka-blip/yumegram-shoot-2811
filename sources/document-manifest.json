@@ -1,0 +1,26 @@
+[
+  {
+    "file": "dist/assets/scripts/original-1.docx",
+    "sha256": "844f4f02243b9801c19c051c848502208d0ee80df6a71310a766358d2aa8fa64"
+  },
+  {
+    "file": "dist/assets/scripts/original-2.docx",
+    "sha256": "3b1e6b03ad3a6c18313dcd66a14636d99666e3b5f893dc50d0e09ea1bcf01ee4"
+  },
+  {
+    "file": "dist/assets/scripts/original-3.docx",
+    "sha256": "25696151f377efb59bbee5c44fb9b95917021748a02fddbf39fb031307d954da"
+  },
+  {
+    "file": "dist/assets/scripts/original-4.docx",
+    "sha256": "68dd1fcc573a7c2219df5a8db78f45710314563295c450d203f2ab9864c16763"
+  },
+  {
+    "file": "dist/assets/scripts/original-5.docx",
+    "sha256": "6a492ed6dec9532712c90ae25b915044530c3702007472a11924ce72a9b8e180"
+  },
+  {
+    "file": "dist/assets/scripts/original-6.docx",
+    "sha256": "79c99bb40eb0eca4be3e43a0a9b25be014b52f7a7f2b25a7a8f9ebb9a67c19ce"
+  }
+]

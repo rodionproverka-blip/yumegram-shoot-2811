@@ -1,0 +1,18 @@
+{
+  "prompt": "Two-panel colored 2D cartoon storyboard, 2 columns 1 row, each vertical 9:16. Use real room and man in attached references: same Pasha black center-parted hair, septum piercing, goatee, white T-shirt, collectible shelves in this room, bright soft cool-white artificial light. BOTH panels are clearly framed as selfie footage recorded by Pasha's OWN left hand: his left forearm extends toward the lower-left camera, camera/phone outside frame, mildly wide selfie perspective. Panel1: standing at shelves with pleased mischievous expression, his right hand relaxed low. Panel2: MATCHING selfie perspective, same arm extending to camera, his ONLY free right hand supports a small clothed fantasy collectible on broad base entirely from UNDER the base near the lens. Do not show a hand holding collectible from side, no third arm, no hand on hip. Base at chest height. Keep his face visible behind it and black shelves visible. No text or panel numbers. Exactly two equal panels.",
+  "references": [
+    "sources/references/room-2.png",
+    "sources/references/room-4.png"
+  ],
+  "grid": [
+    2,
+    1
+  ],
+  "outputFile": "investment-grid.png",
+  "tool": "image_gen.imagegen",
+  "outputSha256": "0afcd2a69e266786904c6a8f7305b1152b84d966ff4bf2fe7e39156222aa8b2a",
+  "referenceHashes": {
+    "room-2.png": "ea19e700cda6c5a6473f67cf5ce8626e50d6d955f81258347541887844033f56",
+    "room-4.png": "3daf3dd5fc3fa91e23078728f97b2cd618eca4c59345294d2db4cd1efcb765a0"
+  }
+}

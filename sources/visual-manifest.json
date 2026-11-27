@@ -1,0 +1,456 @@
+[
+  {
+    "video": "sylus",
+    "output": "assets/frames/sylus-01.webp",
+    "source": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/videos/a.mp4",
+    "second": 6,
+    "crop": null,
+    "masks": null
+  },
+  {
+    "video": "sylus",
+    "output": "assets/frames/sylus-02.webp",
+    "source": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/videos/a.mp4",
+    "second": 108.1,
+    "crop": null,
+    "masks": null
+  },
+  {
+    "video": "sylus",
+    "output": "assets/frames/sylus-03.webp",
+    "source": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/videos/a.mp4",
+    "second": 60.1,
+    "crop": null,
+    "masks": null
+  },
+  {
+    "video": "sylus",
+    "output": "assets/frames/sylus-04.webp",
+    "source": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/videos/a.mp4",
+    "second": 72.1,
+    "crop": null,
+    "masks": null
+  },
+  {
+    "video": "sylus",
+    "output": "assets/frames/sylus-05.webp",
+    "source": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/videos/a.mp4",
+    "second": 114.1,
+    "crop": null,
+    "masks": null
+  },
+  {
+    "video": "sylus",
+    "output": "assets/frames/sylus-06.webp",
+    "source": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/videos/a.mp4",
+    "second": 120.1,
+    "crop": null,
+    "masks": null
+  },
+  {
+    "video": "sylus",
+    "output": "assets/frames/sylus-07.webp",
+    "source": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/videos/a.mp4",
+    "second": 138.2,
+    "crop": null,
+    "masks": null
+  },
+  {
+    "video": "sylus",
+    "output": "assets/frames/sylus-08.webp",
+    "source": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/videos/a.mp4",
+    "second": 174.2,
+    "crop": null,
+    "masks": null
+  },
+  {
+    "video": "sylus",
+    "output": "assets/frames/sylus-09.webp",
+    "source": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/videos/a.mp4",
+    "second": 168.2,
+    "crop": null,
+    "masks": null
+  },
+  {
+    "video": "sylus",
+    "output": "assets/frames/sylus-10.webp",
+    "source": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/videos/a.mp4",
+    "second": 198.2,
+    "crop": null,
+    "masks": null
+  },
+  {
+    "video": "sylus",
+    "output": "assets/frames/sylus-11.webp",
+    "source": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/videos/a.mp4",
+    "second": 186.2,
+    "crop": null,
+    "masks": null
+  },
+  {
+    "video": "ranni",
+    "output": "assets/frames/ranni-01.webp",
+    "source": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/videos/b.mp4",
+    "second": 37,
+    "crop": [
+      25,
+      190,
+      690,
+      470
+    ],
+    "masks": null
+  },
+  {
+    "video": "ranni",
+    "output": "assets/frames/ranni-02.webp",
+    "source": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/videos/b.mp4",
+    "second": 69.9,
+    "crop": [
+      120,
+      110,
+      600,
+      660
+    ],
+    "masks": null
+  },
+  {
+    "video": "ranni",
+    "output": "assets/frames/ranni-03.webp",
+    "source": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/videos/b.mp4",
+    "second": 12.3,
+    "crop": [
+      0,
+      170,
+      460,
+      410
+    ],
+    "masks": null
+  },
+  {
+    "video": "ranni",
+    "output": "assets/frames/ranni-04.webp",
+    "source": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/videos/b.mp4",
+    "second": 74.1,
+    "crop": [
+      60,
+      240,
+      660,
+      670
+    ],
+    "masks": null
+  },
+  {
+    "video": "ranni",
+    "output": "assets/frames/ranni-05.webp",
+    "source": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/videos/b.mp4",
+    "second": 61.7,
+    "crop": [
+      70,
+      310,
+      620,
+      400
+    ],
+    "masks": null
+  },
+  {
+    "video": "ranni",
+    "output": "assets/frames/ranni-06.webp",
+    "source": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/videos/b.mp4",
+    "second": 131.7,
+    "crop": [
+      120,
+      60,
+      560,
+      650
+    ],
+    "masks": null
+  },
+  {
+    "video": "ranni",
+    "output": "assets/frames/ranni-07.webp",
+    "source": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/videos/b.mp4",
+    "second": 111.1,
+    "crop": [
+      0,
+      600,
+      720,
+      600
+    ],
+    "masks": null
+  },
+  {
+    "video": "ranni",
+    "output": "assets/frames/ranni-08.webp",
+    "source": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/videos/b.mp4",
+    "second": 107,
+    "crop": [
+      0,
+      830,
+      720,
+      440
+    ],
+    "masks": null
+  },
+  {
+    "video": "ranni",
+    "output": "assets/frames/ranni-09.webp",
+    "source": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/videos/b.mp4",
+    "second": 53.5,
+    "crop": null,
+    "masks": [
+      [
+        300,
+        300,
+        310,
+        120
+      ],
+      [
+        340,
+        560,
+        220,
+        160
+      ]
+    ]
+  },
+  {
+    "video": "ranni",
+    "output": "assets/frames/ranni-10.webp",
+    "source": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/videos/b.mp4",
+    "second": 74.1,
+    "crop": [
+      60,
+      240,
+      660,
+      670
+    ],
+    "masks": null
+  },
+  {
+    "video": "medicine",
+    "output": "assets/frames/medicine-01.webp",
+    "sheet": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/generations/new-grid.png",
+    "panel": 0,
+    "crop": [
+      2,
+      2,
+      294,
+      440
+    ]
+  },
+  {
+    "video": "medicine",
+    "output": "assets/frames/medicine-02.webp",
+    "sheet": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/generations/new-grid.png",
+    "panel": 1,
+    "crop": [
+      298,
+      2,
+      590,
+      440
+    ]
+  },
+  {
+    "video": "investment",
+    "output": "assets/frames/investment-01.webp",
+    "sheet": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/generations/investment-grid.png",
+    "panel": 0,
+    "crop": [
+      2,
+      2,
+      663,
+      1180
+    ]
+  },
+  {
+    "video": "investment",
+    "output": "assets/frames/investment-02.webp",
+    "sheet": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/generations/investment-grid.png",
+    "panel": 1,
+    "crop": [
+      667,
+      2,
+      1328,
+      1180
+    ]
+  },
+  {
+    "video": "stars",
+    "output": "assets/frames/stars-01.webp",
+    "sheet": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/generations/new-grid.png",
+    "panel": 4,
+    "crop": [
+      2,
+      444,
+      294,
+      883
+    ]
+  },
+  {
+    "video": "stars",
+    "output": "assets/frames/stars-02.webp",
+    "sheet": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/generations/new-grid.png",
+    "panel": 5,
+    "crop": [
+      298,
+      444,
+      590,
+      883
+    ]
+  },
+  {
+    "video": "stars",
+    "output": "assets/frames/stars-03.webp",
+    "sheet": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/generations/new-grid.png",
+    "panel": 6,
+    "crop": [
+      594,
+      444,
+      887,
+      883
+    ]
+  },
+  {
+    "video": "stars",
+    "output": "assets/frames/stars-04.webp",
+    "sheet": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/generations/new-grid.png",
+    "panel": 7,
+    "crop": [
+      891,
+      444,
+      1183,
+      883
+    ]
+  },
+  {
+    "video": "preorder",
+    "output": "assets/frames/preorder-01.webp",
+    "sheet": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/generations/new-grid.png",
+    "panel": 8,
+    "crop": [
+      2,
+      887,
+      294,
+      1325
+    ]
+  },
+  {
+    "video": "preorder",
+    "output": "assets/frames/preorder-02.webp",
+    "sheet": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/generations/new-grid.png",
+    "panel": 9,
+    "crop": [
+      298,
+      887,
+      590,
+      1325
+    ]
+  },
+  {
+    "video": "preorder",
+    "output": "assets/frames/preorder-03.webp",
+    "sheet": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/generations/new-grid.png",
+    "panel": 10,
+    "crop": [
+      594,
+      887,
+      887,
+      1325
+    ]
+  },
+  {
+    "video": "preorder",
+    "output": "assets/frames/preorder-04.webp",
+    "sheet": "/Users/qerg/Documents/Проекты агенты/вообще все возможное/sites/yumegram-shoot-2811/sources/generations/new-grid.png",
+    "panel": 11,
+    "crop": [
+      891,
+      887,
+      1183,
+      1325
+    ]
+  },
+  {
+    "video": "photo",
+    "visual": "photo-visual-0-0",
+    "output": "assets/frames/photo-01.webp",
+    "reusedFrom": "yumegram-shoot-0711"
+  },
+  {
+    "video": "photo",
+    "visual": "photo-visual-1-0",
+    "output": "assets/frames/photo-02.webp",
+    "reusedFrom": "yumegram-shoot-0711"
+  },
+  {
+    "video": "photo",
+    "visual": "photo-visual-1-1",
+    "output": "assets/frames/photo-03.webp",
+    "reusedFrom": "yumegram-shoot-0711"
+  },
+  {
+    "video": "photo",
+    "visual": "photo-visual-1-2",
+    "output": "assets/frames/photo-04.webp",
+    "reusedFrom": "yumegram-shoot-0711"
+  },
+  {
+    "video": "photo",
+    "visual": "photo-visual-2-0",
+    "output": "assets/frames/photo-05.webp",
+    "reusedFrom": "yumegram-shoot-0711"
+  },
+  {
+    "video": "photo",
+    "visual": "photo-visual-2-1",
+    "output": "assets/frames/photo-06.webp",
+    "reusedFrom": "yumegram-shoot-0711"
+  },
+  {
+    "video": "photo",
+    "visual": "photo-visual-2-2",
+    "output": "assets/frames/photo-07.webp",
+    "reusedFrom": "yumegram-shoot-0711"
+  },
+  {
+    "video": "photo",
+    "visual": "photo-visual-2-3",
+    "output": "assets/frames/photo-08.webp",
+    "reusedFrom": "yumegram-shoot-0711"
+  },
+  {
+    "video": "photo",
+    "visual": "photo-visual-3-0",
+    "output": "assets/frames/photo-09.webp",
+    "reusedFrom": "yumegram-shoot-0711"
+  },
+  {
+    "video": "dune",
+    "visual": "dune-visual-0-0",
+    "output": "assets/frames/dune-01.webp",
+    "reusedFrom": "yumegram-shoot-2011"
+  },
+  {
+    "video": "dune",
+    "visual": "dune-visual-1-0",
+    "output": "assets/frames/dune-02.webp",
+    "reusedFrom": "yumegram-shoot-2011"
+  },
+  {
+    "video": "dune",
+    "visual": "dune-visual-2-0",
+    "output": "assets/frames/dune-03.webp",
+    "reusedFrom": "yumegram-shoot-2011"
+  },
+  {
+    "video": "dune",
+    "visual": "dune-visual-3-0",
+    "output": "assets/frames/dune-04.webp",
+    "reusedFrom": "yumegram-shoot-2011"
+  },
+  {
+    "video": "dune",
+    "visual": "dune-visual-4-0",
+    "output": "assets/frames/dune-05.webp",
+    "reusedFrom": "yumegram-shoot-2011"
+  }
+]
